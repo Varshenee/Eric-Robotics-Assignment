@@ -1,0 +1,20 @@
+[
+  {
+    "image": "c13dd7ff601442c7b6fc.jpg",
+    "pt_to_cpu_onnx_max_box_delta_px": 0.00634765625,
+    "cpu_onnx_to_dml_max_box_delta_px": 0.0003662109375,
+    "cpu_onnx_to_dml_max_score_delta": 6.556510925292969e-07
+  },
+  {
+    "image": "6c552d1ef4850e07fb00.jpg",
+    "pt_to_cpu_onnx_max_box_delta_px": 0.003204345703125,
+    "cpu_onnx_to_dml_max_box_delta_px": 0.000244140625,
+    "cpu_onnx_to_dml_max_score_delta": 4.3213367462158203e-07
+  },
+  {
+    "image": "a1886d3f68fef35f0f32.jpg",
+    "pt_to_cpu_onnx_max_box_delta_px": 0.0022125244140625,
+    "cpu_onnx_to_dml_max_box_delta_px": 0.000335693359375,
+    "cpu_onnx_to_dml_max_score_delta": 7.152557373046875e-07
+  }
+]

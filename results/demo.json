@@ -1,0 +1,62 @@
+{
+  "checkpoint": "runs/training/nano/weights/best.pt",
+  "imgsz": 320,
+  "confidence_threshold": 0.25,
+  "camera_profile": "configs/camera.json",
+  "examples": [
+    {
+      "source": "bdd100k",
+      "original": "15f45d14-e1f2be2b.jpg",
+      "test_image": "c13dd7ff601442c7b6fc.jpg",
+      "annotated_image": "runs/demo/cone.jpg",
+      "iou_with_labeled_box": 0.8508946895599365,
+      "detection": {
+        "class": "cone",
+        "confidence": 0.9442063570022583,
+        "xyxy": [
+          176.01168823242188,
+          347.2689208984375,
+          244.45632934570312,
+          469.4256591796875
+        ],
+        "depth_m": 4.911722500469668
+      }
+    },
+    {
+      "source": "bdd100k",
+      "original": "f631192d-8aba6c87.jpg",
+      "test_image": "6c552d1ef4850e07fb00.jpg",
+      "annotated_image": "runs/demo/barrier.jpg",
+      "iou_with_labeled_box": 0.8424282073974609,
+      "detection": {
+        "class": "barrier",
+        "confidence": 0.8787612915039062,
+        "xyxy": [
+          6.7283935546875,
+          360.86962890625,
+          456.956298828125,
+          671.1761474609375
+        ],
+        "depth_m": 2.320286416648735
+      }
+    },
+    {
+      "source": "coco",
+      "original": "000000104198.jpg",
+      "test_image": "a1886d3f68fef35f0f32.jpg",
+      "annotated_image": "runs/demo/stop-sign.jpg",
+      "iou_with_labeled_box": 0.9569769501686096,
+      "detection": {
+        "class": "stop sign",
+        "confidence": 0.9960558414459229,
+        "xyxy": [
+          289.9480285644531,
+          118.86456298828125,
+          495.5584716796875,
+          319.06402587890625
+        ],
+        "depth_m": 1.2487545989900208
+      }
+    }
+  ]
+}

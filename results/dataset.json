@@ -1,0 +1,20 @@
+{
+  "recipe": "scripts.build_experiment defaults with the compact COCO training labels",
+  "images": {
+    "train": {"bdd100k": 276, "roadwork": 300, "coco": 180},
+    "val": {"bdd100k": 45, "roadwork": 40, "coco": 27},
+    "test": {"bdd100k": 47, "roadwork": 40, "coco": 42}
+  },
+  "unique_boxes": {
+    "train": {"cone": 1241, "barrier": 947, "stop sign": 223},
+    "val": {"cone": 165, "barrier": 142, "stop sign": 31},
+    "test": {"cone": 182, "barrier": 151, "stop sign": 44}
+  },
+  "source_sha256": {
+    "discovered_images.zip": "d6868cade16af86d3518d7f1a60455e228cd6f6ebab3ef27d496e3d344f555c1",
+    "roadwork_annotations.zip": "34d54b0a68648f901ac5f5e095b0e2fa82aa8177e80bb27b28c0f9b92efdde11",
+    "bdd-labels/instances_default.json": "c4373cfe7fab18e079b5918079854aaacb0fef2016ec30124eb218e81e03dccc",
+    "coco2017labels.zip": "51a5175c894a7a1010f90eb4cba613473445f02633b684ed46c0292a997d0234",
+    "instances_val2017.json": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f"
+  }
+}

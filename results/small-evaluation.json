@@ -1,0 +1,25 @@
+{
+  "weights": "runs/training/small/weights/best.pt",
+  "split": "test",
+  "imgsz": 320,
+  "device": "cpu",
+  "precision": 0.7607492642187387,
+  "recall": 0.37127076418607396,
+  "map50": 0.4301493517939894,
+  "map50_95": 0.2857097951690787,
+  "per_class": {
+    "cone": {
+      "ap50": 0.32924626385056494,
+      "map50_95": 0.1538358780313511
+    },
+    "barrier": {
+      "ap50": 0.3290073054437428,
+      "map50_95": 0.1829361748828155
+    },
+    "stop sign": {
+      "ap50": 0.6321944860876605,
+      "map50_95": 0.5203573325930697
+    }
+  },
+  "plots": "runs/evaluation/small/plots"
+}

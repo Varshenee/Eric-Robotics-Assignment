@@ -1,0 +1,10 @@
+{
+  "reference_height_px": 720,
+  "focal_y_px": 800.0,
+  "minimum_box_height_px": 8.0,
+  "object_heights_m": {
+    "cone": 0.75,
+    "barrier": 0.90,
+    "stop sign": 0.60
+  }
+}

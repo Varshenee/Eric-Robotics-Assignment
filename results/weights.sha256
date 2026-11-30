@@ -1,0 +1,6 @@
+85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5  data/pretrained/yolo11s.pt
+0ebbc80d4a7680d14987a577cd21342b65ecfd94632bd9a8da63ae6417644ee1  data/pretrained/yolo11n.pt
+81f3c257f92c8829674b2b5887eaa9783e1d3657bad110077ff6112271a64c6b  runs/training/small/weights/best.pt
+463154c4310b533862ea3f59010210bcb6580b88867789ffce138662d4086b10  runs/training/nano/weights/best.pt
+a7bf76b00da33cd736e57716ef3d568e34bb1630ca5fb57531a968916cce4db5  runs/training/small/weights/best.onnx
+0776d5378a223d6f7fbc0a8c2d9bef7798a2d136a71b43fac92dd132ef892f8a  runs/training/nano/weights/best.onnx

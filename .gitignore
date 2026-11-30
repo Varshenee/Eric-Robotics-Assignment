@@ -1,0 +1,17 @@
+/.python/
+/.uv-cache/
+/.venv/
+/.deps/
+/.data-tools/
+/.vision-tools/
+/.cpu-deps/
+/.onnx-tools/
+/data/
+/runs/
+/.ultralytics/
+__pycache__/
+*.py[cod]
+*.pt
+*.onnx
+*.cache
+/README 1.cd

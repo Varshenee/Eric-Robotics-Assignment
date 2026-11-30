@@ -1,0 +1,57 @@
+{
+  "imgsz": 320,
+  "warmup": 15,
+  "frames": 80,
+  "batch": 1,
+  "precision": "FP32",
+  "cpu_threads": 4,
+  "torch": "2.9.1+cpu",
+  "ultralytics": "8.3.221",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "images": [
+    "data\\assignment\\images\\test\\00d649a45082e0a1fada.jpg",
+    "data\\assignment\\images\\test\\045f625ddb48f56037f3.jpg",
+    "data\\assignment\\images\\test\\122a1afac25a06e207bb.jpg",
+    "data\\assignment\\images\\test\\13257521177fb31a1932.jpg",
+    "data\\assignment\\images\\test\\13a2e093f78242c83fcf.jpg",
+    "data\\assignment\\images\\test\\15234c0a7d167f219c51.jpg",
+    "data\\assignment\\images\\test\\177a16a153e384e7443d.jpg",
+    "data\\assignment\\images\\test\\18aa7679ef4aa6919c27.jpg",
+    "data\\assignment\\images\\test\\1b84c6eb650f77532334.jpg",
+    "data\\assignment\\images\\test\\1e09357e8a1da7fda64c.jpg",
+    "data\\assignment\\images\\test\\20742c0b0deb8d2c6130.jpg",
+    "data\\assignment\\images\\test\\21ec1d4932c72ccb54e7.jpg",
+    "data\\assignment\\images\\test\\2387868faabda108661e.jpg",
+    "data\\assignment\\images\\test\\2466395940f413b9b526.jpg",
+    "data\\assignment\\images\\test\\2572061c45d8a5928053.jpg",
+    "data\\assignment\\images\\test\\28c67037e2c6cf1ae639.jpg",
+    "data\\assignment\\images\\test\\2b4d8a5404d27eca2b0e.jpg",
+    "data\\assignment\\images\\test\\2d9e08ded8ec4972f465.jpg",
+    "data\\assignment\\images\\test\\31b38b4ae2bc99fa0c54.jpg",
+    "data\\assignment\\images\\test\\331d53040108d187e891.jpg",
+    "data\\assignment\\images\\test\\33eacc1e2cb464a82d3b.jpg",
+    "data\\assignment\\images\\test\\352455c43a33b2b250b3.jpg",
+    "data\\assignment\\images\\test\\35f876795119202da3ae.jpg",
+    "data\\assignment\\images\\test\\373565558897d6ebaca5.jpg"
+  ],
+  "measurements": [
+    {
+      "weights": "runs/training/small/weights/best.pt",
+      "size_mib": 18.247034072875977,
+      "device": "cpu",
+      "hardware": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "fps": 36.573605430508785,
+      "median_ms": 27.467450010590255,
+      "p95_ms": 29.19500001007691
+    },
+    {
+      "weights": "runs/training/nano/weights/best.pt",
+      "size_mib": 5.175928115844727,
+      "device": "cpu",
+      "hardware": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+      "fps": 63.37008613374677,
+      "median_ms": 16.013999993447214,
+      "p95_ms": 17.302499967627227
+    }
+  ]
+}
